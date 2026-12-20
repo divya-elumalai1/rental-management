@@ -1,0 +1,15 @@
+{
+  "name": "rental-management-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Initial in-memory API for the Smart Rental Management System",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
