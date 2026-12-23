@@ -1,3 +1,24 @@
 node_modules/
 .env
 npm-debug.log*
+
+# Maven
+target/
+
+# IntelliJ
+.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Maven Wrapper JAR (keep wrapper scripts)
+!.mvn/wrapper/maven-wrapper.jar
